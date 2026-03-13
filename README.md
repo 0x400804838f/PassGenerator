@@ -151,7 +151,7 @@ dist/ - Directorio de distribución con el ejecutable (generado)
 MIT License
 
 👨‍💻 Author / Autor
-Tu Nombre / Your Name
+مجهول / مجهول
 
 🤝 Contributing / Contribuciones
 Contributions, issues, and feature requests are welcome. / Las contribuciones, problemas y solicitudes de características son bienvenidos.
